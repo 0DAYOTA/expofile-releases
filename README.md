@@ -41,6 +41,6 @@ The installed app checks for a new version on its own, downloads it in the backg
 
 ## License
 
-See [LICENSE.md](LICENSE.md). In short: free to download and use, not free to copy, redistribute, or reverse engineer.
+Copyright 2026 DAYOTA. Licensed under the [Apache License 2.0](LICENSE). The license does not grant rights to the Expofile name or logo. Third-party software (Electron, three.js, pdf.js, lottie-web, yauzl, electron-updater) stays under its own open-source licenses.
 
 See [CHANGELOG.md](CHANGELOG.md) for every past version.
