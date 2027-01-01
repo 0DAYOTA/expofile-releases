@@ -6,7 +6,7 @@ A Windows desktop app that finds, stores and previews any kind of creative file,
 
 ## Download
 
-**[Download Expofile 1.34.0 for Windows](https://github.com/0DAYOTA/expofile-releases/releases/download/v1.34.0/Expofile-Setup-1.34.0.exe)** (about 172 MB)
+**[Download Expofile 1.35.0 for Windows](https://github.com/0DAYOTA/expofile-releases/releases/download/v1.35.0/Expofile-Setup-1.35.0.exe)** (about 172 MB)
 
 Get the newest version from **[Releases](../../releases/latest)**. Download `Expofile-Setup-<version>.exe` and run it. No admin rights needed, installs for your Windows user only.
 
