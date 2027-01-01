@@ -6,7 +6,7 @@ A Windows desktop app that finds, stores and previews any kind of creative file,
 
 ## Download
 
-**[Download Expofile 1.33.0 for Windows](https://github.com/0DAYOTA/expofile-releases/releases/download/v1.33.0/Expofile-Setup-1.33.0.exe)** (about 172 MB)
+**[Download Expofile 1.34.0 for Windows](https://github.com/0DAYOTA/expofile-releases/releases/download/v1.34.0/Expofile-Setup-1.34.0.exe)** (about 172 MB)
 
 Get the newest version from **[Releases](../../releases/latest)**. Download `Expofile-Setup-<version>.exe` and run it. No admin rights needed, installs for your Windows user only.
 
@@ -41,6 +41,6 @@ The installed app checks for a new version on its own, downloads it in the backg
 
 ## License
 
-Copyright 2026 DAYOTA. Licensed under the [Apache License 2.0](LICENSE). The license does not grant rights to the Expofile name or logo. Third-party software (Electron, three.js, pdf.js, lottie-web, yauzl, electron-updater) stays under its own open-source licenses.
+Copyright 2026-2027 DAYOTA. From version 1.34.0, Expofile has its own [license](LICENSE): free for personal and commercial work, but not to copy, change or resell. Versions 1.29 to 1.33 stay under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). No license grants rights to the Expofile name or logo. Third-party software (Electron, three.js, pdf.js, lottie-web, yauzl, electron-updater) stays under its own open-source licenses.
 
 See [CHANGELOG.md](CHANGELOG.md) for every past version.
