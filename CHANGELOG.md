@@ -2,6 +2,11 @@
 
 All notable changes to Expofile. Dates as given by the project.
 
+## 1.35.0 - 1 January 2027
+- ProRes videos with sound show their picture now, on hover and in the details. Before, only the sound played
+- Videos in a format that cannot play here show a small copy of the first 15 seconds in the details
+- The buttons of the update card stay in view in a small window
+
 ## 1.34.0 - 1 January 2027
 - A card tells you when an update is ready and shows what is new. It stays until you choose
 - Restart and update installs a new version right away, but never while your files are being copied, converted or saved
